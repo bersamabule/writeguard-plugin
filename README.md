@@ -1,4 +1,4 @@
-# WriteGuard Teacher Skills Plugin
+# WriteGuard Classroom — Teacher Skills Plugin
 
 Prepare classroom writing tasks, debrief anonymized student drafting activity, and queue teacher-approved follow-ups directly from Claude — keeping WriteGuard's classroom UI optional outside class.
 

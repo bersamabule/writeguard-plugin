@@ -1,8 +1,10 @@
 {
-  "name": "writeguard",
-  "displayName": "WriteGuard",
+  "name": "writeguard-classroom",
+  "displayName": "WriteGuard Classroom",
   "version": "1.0.0",
   "description": "Prepare assignments, debrief coded classroom writing activity (S01..), and stage teacher-approved follow-ups from Claude using your WriteGuard workspace.",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://writeguard.org/privacy",
   "author": {
     "name": "RunCraft Engineering",
     "url": "https://writeguard.org"
