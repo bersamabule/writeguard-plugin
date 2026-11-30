@@ -1,0 +1,11 @@
+{
+  "name": "writeguard",
+  "displayName": "WriteGuard",
+  "version": "1.0.0",
+  "description": "Prepare assignments, debrief coded classroom writing activity (S01..), and stage teacher-approved follow-ups from Claude using your WriteGuard workspace.",
+  "author": {
+    "name": "RunCraft Engineering",
+    "url": "https://writeguard.org"
+  },
+  "license": "MIT"
+}

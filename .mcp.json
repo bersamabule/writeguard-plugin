@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "writeguard": {
+      "type": "http",
+      "url": "https://app.writeguard.org/mcp"
+    }
+  }
+}
