@@ -1,10 +1,25 @@
 {
   "name": "writeguard-classroom",
   "displayName": "WriteGuard Classroom",
-  "version": "1.0.0",
-  "description": "Prepare assignments, debrief coded classroom writing activity (S01..), and stage teacher-approved follow-ups from Claude using your WriteGuard workspace.",
+  "version": "1.1.0",
+  "description": "Prepare lessons and multi-lesson units, run morning cross-class briefs, debrief coded classroom activity (S01..), prep conference notes, and stage teacher-approved follow-ups from Claude using WriteGuard.",
   "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://writeguard.org/mcp-connector",
+  "repository": "https://github.com/bersamabule/writeguard-plugin",
+  "documentationUrl": "https://writeguard.org/mcp-connector",
+  "supportUrl": "https://writeguard.org/help/",
   "privacyPolicyUrl": "https://writeguard.org/privacy",
+  "termsOfServiceUrl": "https://writeguard.org/terms",
+  "keywords": [
+    "education",
+    "writing",
+    "teachers",
+    "classroom",
+    "mcp",
+    "ib",
+    "igcse",
+    "process-verification"
+  ],
   "author": {
     "name": "RunCraft Engineering",
     "url": "https://writeguard.org"
