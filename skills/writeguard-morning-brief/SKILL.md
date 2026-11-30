@@ -21,7 +21,7 @@ Give the teacher a calm, high-signal cross-class teaching brief before lessons b
    - Follow with compact per-class blocks (`Class Name · Task Title · N coded rows`): keep each block to at most 4 concise bullets.
    - Remind the teacher calmly once at the bottom that codes (`S01..`) match row order inside each class's WriteGuard screen — never guess student names or claim AI detection.
 4. **Offer high-leverage, teacher-confirmed next steps:**
-   - Offer exact batch options the teacher can trigger in one reply (e.g., *"Say yes to stage `propose_more_time` for `S03, S07` in Grade 8 Love until `15:00`, or `propose_show_task` for your reviewed Bell-Ringer draft"*).
+   - Offer exact batch options the teacher can trigger in one reply (e.g., *"Say yes to stage `propose_more_time` for `S03, S07` in Year 9 English until `15:00`, or `propose_show_task` for your reviewed Bell-Ringer draft"*).
    - Never call `draft_task` or any `propose_*` tool during a morning brief unless the teacher explicitly requested staging actions in the same prompt.
 
 ## Strict Guardrails
