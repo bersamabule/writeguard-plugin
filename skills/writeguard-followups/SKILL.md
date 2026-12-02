@@ -16,9 +16,9 @@ Prepare and stage classroom follow-ups cleanly onto WriteGuard's **"Waiting for 
    - **Returning work (`propose_return`):** Draft a warm, constructive, plain-English `comment` (actionable next step for the student, free of AI-detector claims) and confirm both the coded recipients and message if the teacher didn't provide specific wording.
    - **Showing a hidden task (`propose_show_task`):** Note that WriteGuard only permits showing hidden tasks that have already been marked reviewed inside Tasks; if the server refuses an unreviewed draft, tell the teacher clearly to tap **Mark reviewed** at its Tasks link first.
 3. **Stage proposals using only WriteGuard's live proposal tools:**
-   - Call `propose_more_time`, `propose_return`, or `propose_show_task` with checked arguments and deduplicated `S01..` codes.
+   - Call `propose_more_time`, `propose_return`, `propose_remind` (daytime 06:00-21:00 only), or `propose_show_task` with checked arguments and deduplicated `S01..` codes.
    - If the server returns a batch-size cap error for very large selections, split the `student_codes` into compliant chunks and report every queued `proposal_id`.
-   - Do **not** invent or call unserved tools (such as reminder or notification tools — WriteGuard serves only `list_classes`, `get_class_facts`, `get_task_spec`, `draft_task`, `propose_return`, `propose_more_time`, and `propose_show_task`).
+   - Call `tools/list` whenever checking which tools are enabled for this workspace rather than guessing tool names.
 4. **Always close with the human-approval confirmation:**
    - Report the exact coded summary (`S03`, `S07`, etc.) and `proposal_id` returned by WriteGuard.
    - Explicitly state that **nothing has been changed or sent to students yet** — the staged proposal sits in **"Waiting for your yes"** (`/teacher/approvals` or the Right AI Dock) until the teacher approves it inside WriteGuard.

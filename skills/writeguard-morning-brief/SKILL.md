@@ -8,9 +8,9 @@ Give the teacher a calm, high-signal cross-class teaching brief before lessons b
 ## Workflow
 
 1. **Pull the teacher's active roster cleanly within read limits:**
-   - Call `list_classes({ include_archived: false })` first.
-   - Do not guess class IDs or invent sections. If the teacher asked about a subset (e.g., `"my Grade 8 classes"` or `"Period 1 and Period 3"`), filter to those matching classes; otherwise sweep up to `12` active classes that have active or recent tasks (leaving generous headroom under the `120 reads / 10 min` limit).
-   - Call `get_class_facts({ class_id })` for each selected class. If `get_class_facts` shows an unshown draft in `tasks` (`shown: false`) alongside an active classroom task (`shown: true`), also inspect the active task if needed to gather live counts.
+   - Call `get_whats_new` first (with `since_iso` if known, or omitted for the past 24 hours) for a 1-call cross-class delta of new submissions, return requests, waiting proposals, part checks, and `Ready at +5` counts, plus `list_classes({ include_archived: false })` when checking unshown drafts.
+   - Do not guess class IDs or invent sections. If the teacher asked about a subset (e.g., `"my Grade 8 classes"` or `"Period 1 and Period 3"`), filter to those matching classes; otherwise call `get_class_facts({ class_id })` (and `get_task_diagnostics` where item checks ran) for active classes needing closer inspection (up to `12` classes, leaving generous headroom under the `120 reads / 10 min` limit).
+   - If `get_class_facts` shows an unshown draft in `tasks` (`shown: false`) alongside an active classroom task (`shown: true`), also inspect the active task if needed to gather live counts.
 2. **Read `references/morning-triage-rubric.md` and sort findings into 4 action buckets:**
    - **Priority Check-ins (first 5 minutes of class):** Coded students (`S01..`) combining low progress (under `10` active minutes or low word count relative to prompt) with missed `Ready at +5` or high unreviewed paste/tab-away spikes.
    - **Stalled Starts / Extensions Needed:** Coded rows needing a gentle nudge or deadline adjustment, clearly noting whether work is not started, drafting, or submitted.

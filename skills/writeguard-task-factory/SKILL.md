@@ -17,8 +17,9 @@ Turn a teacher's rough teaching idea into a clean, classroom-ready `wg-task/3` a
    - Call `get_task_spec` (passing `grade` if known) BEFORE writing any JSON spec, so block names, field limits, and schema constraints match the live server exactly.
 3. **Read `references/task-quality-checklist.md` and craft a concise, EAL-friendly `wg-task/3` spec:**
    - Set `"schema": "wg-task/3"`, concise `"title"` (<= 120 chars), accurate `"intent"`, clear student `"instructions"` (<= 600 chars), and `1` to `12` purposeful `"parts"`.
-   - Give every part a clear `"ican"` statement starting with `"I can"`, short readable `"do"` steps, and a pinned `"ref"` or `"model"` part when students benefit from keeping success criteria visible while writing.
-   - Keep teacher `"answer"`, `"why"`, and `"wrong"` keys separated inside item definitions, and make sure `"wrong"` hints explain the misconception without giving away the answer.
+   - Place part-level flags (`"pin"`, `"check"`) on the part object and block-specific fields (`"ican"`, `"do"`, `"read"`, `"ref"`, `"items"`, `"boxes"`, `"sections"`) inside each part's `"content": { ... }` object. Use `"short"` for paragraph/box writing and `"long"` for extended multi-section essays.
+   - Give every part a clear `"ican"` statement starting with `"I can"`, short readable `"do"` steps, and a pinned `"ref"` or `"example"` part when students benefit from keeping success criteria visible while writing.
+   - Keep teacher `"answer"`, `"why"`, and `"wrong"` (`[{ "answer": "...", "why": "..." }]`) keys separated inside item definitions, and make sure `"wrong"` hints explain the misconception without giving away the answer.
 4. **Validate & save via `draft_task`:**
    - Call `draft_task({ class_id, spec, due_date? })` (`due_date` in ISO-8601 when specified; omit to let WriteGuard default).
    - If `draft_task` returns `spec_problems` or `blocked` with path errors, fix every reported field and call `draft_task` again without asking the user to debug JSON.

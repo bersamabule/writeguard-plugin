@@ -6,10 +6,10 @@ Use these tested progressions to turn rough unit plans into coherent sequences t
 
 | Lesson | Classroom Role | Typical Duration | Recommended `pasting` | Recommended `parts` Mix |
 |---|---|---|---|---|
-| **01 · Spark & Cold Write** | Establish baseline voice, topic stance, and unassisted fluency. | `20–30` min | `"standard"` (or `"paste_disabled"` for clean baseline) | Pinned `ref` (goal + 2 criteria), 1 `write` block with modest target. |
-| **02 · Evidence & Sentence Craft** | Practice selecting evidence, citing, or structuring claims with worked models. | `30–40` min | `"paste_same_page"` (students may quote/copy only from on-page source text) | `model` / `read` passage, structured `rows` practice with `example`, short `write` paragraph. |
-| **03 · Guided Full Draft** | Compose full body/draft in class using pinned rubric criteria & starter bank. | `40–50` min | `"standard"` | Pinned `ref` (transition words + rubric), 1–2 extended `write` sections (`intro`, `body_conclusion`). |
-| **04 · Revision or Timed Checkpoint** | Focused revision pass or supervised summative response under clean conditions. | `35–55` min | `"paste_disabled"` (if summative) or `"standard"` (if revision) | Pinned checklist `ref`, final `write` block (plus concise reflection `write` if desired). |
+| **01 · Spark & Cold Write** | Establish baseline voice, topic stance, and unassisted fluency. | `20–30` min | `"standard"` (or `"paste_disabled"` for clean baseline) | Pinned `ref` (goal + 2 criteria), 1 `short` paragraph block with modest target. |
+| **02 · Evidence & Sentence Craft** | Practice selecting evidence, citing, or structuring claims with worked models. | `30–40` min | `"paste_same_page"` (students may quote/copy only from on-page source text) | `example` / `ref` passage, structured `rows` practice with worked `example`, 1 `short` paragraph block. |
+| **03 · Guided Full Draft** | Compose full body/draft in class using pinned rubric criteria & starter bank. | `40–50` min | `"standard"` | Pinned `ref` (transition words + rubric), 1 `long` multi-section block (`sections`: intro + body/conclusion). |
+| **04 · Revision or Timed Checkpoint** | Focused revision pass or supervised summative response under clean conditions. | `35–55` min | `"paste_disabled"` (if summative) or `"standard"` (if revision) | Pinned checklist `ref`, final `long` essay block (plus concise reflection `short` block if desired). |
 
 ## Craft Rules Across a Sequence
 
