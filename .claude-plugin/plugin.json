@@ -2,7 +2,7 @@
   "name": "writeguard-classroom",
   "displayName": "WriteGuard Classroom",
   "version": "1.1.0",
-  "description": "Prepare lessons and multi-lesson units, run morning cross-class briefs, debrief coded classroom activity (S01..), prep conference notes, and stage teacher-approved follow-ups from Claude using WriteGuard.",
+  "description": "Turn Word handouts into hidden classroom writing tasks, check coded (S01..) student progress, prep parent conferences, and queue extensions or revision returns in WriteGuard with zero student names shared.",
   "icon": "./.claude-plugin/icon.png",
   "homepage": "https://writeguard.org/mcp-connector",
   "repository": "https://github.com/bersamabule/writeguard-plugin",
