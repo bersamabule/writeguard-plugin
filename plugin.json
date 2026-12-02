@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "writeguard",
+  "displayName": "WriteGuard",
+  "version": "1.0.0",
+  "description": "Review class writing progress, draft hidden lessons, and prepare printable coaching slips in WriteGuard — while student names stay private.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Give me a quick morning brief across my active WriteGuard classes",
+    "How did my latest writing assignment go — completion, accuracy, and who needs a check-in?",
+    "Draft a 35-minute writing lesson for my class and save it as a hidden preview"
+  ],
+  "author": {
+    "name": "WriteGuard",
+    "email": "hello@writeguard.org",
+    "url": "https://writeguard.org"
+  },
+  "homepage": "https://writeguard.org",
+  "repository": "https://github.com/bersamabule/writeguard-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "writeguard",
+    "education",
+    "teaching",
+    "classroom",
+    "writing",
+    "teacher assistant",
+    "lesson planning",
+    "student feedback"
+  ]
+}

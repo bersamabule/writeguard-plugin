@@ -1,28 +1,11 @@
 {
-  "name": "writeguard-classroom",
-  "displayName": "WriteGuard Classroom",
-  "version": "1.2.0",
-  "description": "Turn Word handouts into hidden classroom writing tasks, check coded (S01..) progress and question diagnostics, stage printable coaching slips, and queue follow-ups in WriteGuard with zero student names shared.",
-  "icon": "./.claude-plugin/icon.png",
-  "homepage": "https://writeguard.org/mcp-connector",
-  "repository": "https://github.com/bersamabule/writeguard-plugin",
-  "documentationUrl": "https://writeguard.org/mcp-connector",
-  "supportUrl": "https://writeguard.org/help/",
-  "privacyPolicyUrl": "https://writeguard.org/privacy",
-  "termsOfServiceUrl": "https://writeguard.org/terms",
-  "keywords": [
-    "education",
-    "writing",
-    "teachers",
-    "classroom",
-    "mcp",
-    "ib",
-    "igcse",
-    "process-verification"
-  ],
+  "name": "writeguard",
+  "version": "1.0.0",
+  "description": "Review class writing progress, draft hidden lessons, and prepare printable coaching slips in WriteGuard — while student names stay private.",
   "author": {
-    "name": "RunCraft Engineering",
+    "name": "WriteGuard",
+    "email": "hello@writeguard.org",
     "url": "https://writeguard.org"
   },
-  "license": "MIT"
+  "homepage": "https://writeguard.org"
 }
